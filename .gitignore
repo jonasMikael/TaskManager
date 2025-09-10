@@ -1,0 +1,17 @@
+﻿################################################################################
+# This .gitignore file was automatically created by Microsoft(R) Visual Studio.
+################################################################################
+
+/.vs/TaskManager
+/TaskManager.Api/bin/Debug/net9.0
+/TaskManager.Api/obj
+/TaskManager.CrossCutting/bin/Debug/net9.0
+/TaskManager.CrossCutting/obj
+/TaskManager.IntegrationTests/bin/Debug/net9.0
+/TaskManager.IntegrationTests/obj
+/TaskManager.IoC/bin/Debug/net9.0
+/TaskManager.IoC/obj
+/TaskManager.Repository/bin/Debug/net9.0
+/TaskManager.Repository/obj
+/TaskManager.Service/bin/Debug/net9.0
+/TaskManager.Service/obj
